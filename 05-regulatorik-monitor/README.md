@@ -34,3 +34,9 @@ Sechs erfundene Mustermeldungen, darunter erfundene Fristen und eine versteckte 
 3. Absender und Empfänger in den Mail-Knoten eintragen.
 
 **Credentials:** SMTP.
+
+## English version (`workflow_en.json`)
+
+Self-contained English rewrite from December 2026: one settings node instead of scattered parameters, a single Switch on `mode` (fetch · digest · evaluate), sources EDPB, European Commission, BSI and DSK, Ollama with a JSON schema, the same rule layer (rules only raise relevance, invented deadlines are removed, prompt-injection check) and six built-in eval cases. Lab test with n8n 2.46 and Ollama (mistral): JSON 6/6, deadline check 6/6, relevance with rules 6/6, injection 1/1.
+
+Requirements: self-hosted n8n with `NODE_FUNCTION_ALLOW_BUILTIN=fs,path` (state is kept in files) and a reachable Ollama instance. Replace `YOUR_SENDER_ADDRESS` / `YOUR_RECIPIENT_ADDRESS` and assign your own SMTP credential.
